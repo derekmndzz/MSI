@@ -1,0 +1,11 @@
+
+        #contact-float-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+        }
+
+        .faq-scroll {
+            overflow-y: scroll;
+            scrollbar-color: #e84393 #0d1a26;
+        }
